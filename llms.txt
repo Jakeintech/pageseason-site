@@ -1,0 +1,22 @@
+# Pageseason
+
+> A 100 day challenge app for iPhone. A person picks up to three things, marks each day, and after 100 days has a finished book of what they did.
+
+- Status: coming to the App Store. There is no download link yet.
+- Price: the whole season, the finished book, PDF export, shared pictures and backups are free. Three extra book styles are one payment of $4.99 in the US. No subscription.
+- A season can start on any date. It is 100 calendar days: 14 chapters of seven days and a last one of two.
+- Each day adds a page. Done, a smaller version, partly done, a rest and a day not done each have their own mark. Nothing resets after a missed day.
+- Plans: every day with two spare days in each full chapter, set days of the week, or a number of days a chapter.
+- No score, percentage, rank or feed.
+- Data stays on the device. No account, no server, no tracking, no analytics.
+- Needs an iPhone with iOS 26. The language is English.
+
+## Pages
+
+- [Home](https://jakeintech.github.io/pageseason-site/): what the app does, with a sample season to pull through day by day
+- [Help](https://jakeintech.github.io/pageseason-site/support.html): common questions, how counting works, backups, purchases, contact
+- [Privacy](https://jakeintech.github.io/pageseason-site/privacy.html): what the app stores and where, what Apple's services do, what the site's host may log
+
+## Contact
+
+info@jakeawilliams.com
